@@ -1,0 +1,9 @@
+modele,famille,auc_moy,auc_std,f1_moy,f1_std,acc_moy,acc_std
+"Linéaire (tf-idf trigrammes, réels)",réel,0.9944,0.0043,0.9517,0.0133,0.9876,0.0033
+"kNN cosinus (tf-idf trigrammes, réels)",réel,0.9748,0.0095,0.9221,0.0182,0.9804,0.0043
+"Random forest (tf-idf trigrammes, réels)",réel,0.9966,0.0019,0.9420,0.0092,0.9853,0.0022
+kNN Hamming (octets),chaîne,0.9150,0.0176,0.6902,0.0382,0.9343,0.0060
+kNN Levenshtein (octets),chaîne,0.9374,0.0083,0.8263,0.0127,0.9604,0.0025
+"Boules 257-adiques (octets bruts, N=64)",p-adique,0.8538,0.0129,0.5883,0.0334,0.9053,0.0075
+"Boules 257-adiques (ruban tf-idf, 8 trigrammes)",p-adique,0.7683,0.0239,0.4201,0.0499,0.8814,0.0089
+"Random forest (ruban tf-idf, chiffres 257-adiques)",p-adique,0.9313,0.0144,0.7565,0.0204,0.9458,0.0037
